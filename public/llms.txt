@@ -1,0 +1,37 @@
+# Reza Jafar
+
+> SRE turned AI engineer. Building reliable agentic systems.
+
+## About
+
+Reza Jafar is a software engineer based in the Los Angeles area. He started in cloud infrastructure at AWS, moved into backend engineering and SRE at Apex Fintech Solutions and Bakkt in fintech, then went deep on LLM observability and reliability. Now he designs agent architectures, builds toolchains, and ships software that reasons.
+
+## Areas of Expertise
+
+- Cloud & SRE: AWS, infrastructure, reliability engineering
+- AI Agents: RAG, orchestration, LLM ops, fine-tuning
+- Backend Engineering: APIs, distributed systems, fintech
+
+## Experience
+
+- LLM Observability & Reliability Engineer at DigitizedLLC (2024-2025)
+- Backend Software Engineer, SRE at Bakkt (2023-2024)
+- Software Engineer, SRE at Apex Fintech Solutions (2023)
+- Cloud Support Engineer at Amazon Web Services (2021-2022)
+
+## Education
+
+- BS Computer Information Systems, California State Polytechnic University-Pomona (2016-2020)
+
+## Projects
+
+- Shopify MCP Server: An MCP server that lets AI agents interact with Shopify stores
+  - https://glama.ai/mcp/servers/@rezapex/shopify-mcp-server-main
+
+## Links
+
+- Website: https://rezajafar.com
+- GitHub: https://github.com/creativerezz
+- LinkedIn: https://linkedin.com/in/rezajafar
+- X: https://x.com/creativerezz
+- Email: admin@rezajafar.com
